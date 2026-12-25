@@ -949,15 +949,6 @@
     document.getElementById("events-list").innerHTML = EVENTS.map(e => `<div class="list-row" style="border:1px solid var(--border);border-radius:12px;padding:8px 12px;"><strong>${e.t}</strong><span class="chip-gold">${e.d}</span></div>`).join("");
     document.getElementById("duas-list").innerHTML = DUAS.map(d => `<div style="border:1px solid var(--border);border-radius:14px;padding:12px;"><div style="font-weight:800;font-size:0.84rem;color:var(--emerald);">${d.title}</div><div style="margin:4px 0;line-height:1.9;">${d.text}</div><div style="font-size:0.74rem;color:var(--gold);">${d.ref}</div></div>`).join("");
 
-    // Reveal APK download link if hosted on GitHub Pages
-    if (location.hostname.endsWith("github.io")) {
-      const user = location.hostname.split(".")[0];
-      const repo = location.pathname.split("/").filter(Boolean)[0] || "sakina-islamic-app";
-      const box = document.getElementById("apk-download-box");
-      document.getElementById("apk-link").href = `https://github.com/${user}/${repo}/releases/latest`;
-      box.classList.remove("hidden");
-    }
-
     renderHome(); renderQuranList(); renderTasbih(); renderQibla(); renderZakat();
     setInterval(renderHome, 1000);
   </script>
