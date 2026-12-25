@@ -1,0 +1,19 @@
+{
+  "name": "سكينة — تطبيق إسلامي متكامل",
+  "short_name": "سكينة",
+  "description": "مواقيت الصلاة، القرآن الكريم، الأذكار، المسبحة الإلكترونية، اتجاه القبلة، التقويم الهجري، حاسبة الزكاة، والأدعية.",
+  "start_url": "./",
+  "display": "standalone",
+  "dir": "rtl",
+  "lang": "ar",
+  "background_color": "#FAF6EE",
+  "theme_color": "#0F5132",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+# انسخ هذا الملف إلى android/key.properties بعد إنشاء مفتاح التوقيع الخاص بك:
+# keytool -genkey -v -keystore ~/sakina-upload-key.jks -keyalg RSA -keysize 2048 -validity 10000 -alias upload
+storePassword=YOUR_STORE_PASSWORD
+keyPassword=YOUR_KEY_PASSWORD
+keyAlias=upload
+storeFile=/absolute/path/to/sakina-upload-key.jks
